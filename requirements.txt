@@ -1,0 +1,13 @@
+customtkinter>=5.2.0
+keyboard>=0.13.5
+pywin32>=306; sys_platform == 'win32'
+playwright>=1.40.0
+cryptography>=41.0.0
+aiofiles>=23.2.0
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.14
+pyautogui>=0.9.53
+Pillow>=10.0.0
+edge-tts>=6.1.0
+python-dotenv>=1.0.1
